@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Ayeo runtime data: never commit a library, database or export
+*.db
+*.db-shm
+*.db-wal
+data/
+library/
+exports/
+originals/
+settings.json
+audit*.log
+*.log
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Models, installers and build output
+models/
+*.gguf
+*.onnx
+*.npy
+*.zip
+*.exe
+*.msi
+build/
+dist/
+releases/
+
+# FileWize runtime data
+activity*.json
+activity-log.csv
+errors.log
+engine-errors.log
+licence.json
+index/
+engine/python/
+engine/model/
+engine/wheels/
+work/

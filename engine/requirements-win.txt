@@ -1,0 +1,8 @@
+# Windows engine packages (win_amd64, Python 3.14; every one has a cp314 or abi3/pure wheel). pip download --require-hashes refuses anything that does not match.
+# sha256 values from PyPI's JSON API (pypi.org/pypi/<name>/<version>/json), 9 Nov 2026.
+onnxruntime==1.31.0 --hash=sha256:83e3dbcf6abc6189c4bdf7d329c07ba1133c88172134c266d84b4409aa3b9dbf
+numpy==2.5.4 --hash=sha256:2ca144f15135b6212a5c47b1e2aeca6e412f102f95a2d5d88d8aec77eb255de3
+tokenizers==0.23.3 --hash=sha256:1f0823bb00c5fdc98e487354d54dd55a03848d61a1a0bf29a68c77f24f3b26c3
+pypdfium2==5.15.0 --hash=sha256:eaa06c2e059ae0bd520acd67259a2ee29e15fc1751a566f4e2ac29ec345646f7
+olefile==0.47 --hash=sha256:543c7da2a7adadf21214938bb79c83ea12b473a4b6ee4ad4bf854e7715e13d1f
+striprtf==0.0.33 --hash=sha256:f9637632a4414de05b1c399ee34d324dc336133ae45769992143a024e0f919ef
