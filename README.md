@@ -22,7 +22,7 @@ Nico Landman built FileWize with Grok Bot. A dedicated FileWize bot wrote the co
 ## Status
 
 - Version 2.x (the Find, Duplicates and Cleanup version) runs on the author's laptop.
-- It is a one-off US$9.99 purchase on the Microsoft Store, with no trial and no subscription. The Store packaging is prepared and is not part of this repository. The licence check in this snapshot dates from an earlier yearly-subscription plan and stays visible in the code. The author has accepted that anyone who reads this repository can see it.
+- It is a one-off US$9.99 purchase on the Microsoft Store, with no trial and no subscription. The Store packaging is prepared and is not part of this repository.
 - Tests in `tests/` ran against sample files in a temporary folder. The Python tests (`test_engine.py` and the others) need the Windows engine bundle or a matching Python environment.
 
 ## What is in this repository
